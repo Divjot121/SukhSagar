@@ -6,9 +6,9 @@
 
 const SITE_CONFIG = {
   // ===== Clinic Identity =====
-  clinicName: "SukhSagar",
+  clinicName: "Sukh-Nehar",
   clinicSubtitle: "Multi-Speciality Clinic",
-  clinicFullName: "Sukh Sagar Multi-Speciality Clinic",
+  clinicFullName: "Sukh-Nehar Multi-Speciality Clinic",
 
   // ===== Contact Details =====
   phone1: "+91 98765 43210",
@@ -77,5 +77,5 @@ const SITE_CONFIG = {
   mapEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3396.3789!2d74.8723!3d31.6340!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sSultanwind+Road+Amritsar!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin",
 
   // ===== Footer =====
-  copyrightYear: "2025",
+  copyrightYear: "2026",
 };
